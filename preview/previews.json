@@ -1,1 +1,12 @@
-{}
+{
+  "moonrise": {
+    "branch": "worktree-moonrise",
+    "builds": [
+      {
+        "hash": "1c294b0",
+        "sha": "1c294b0a1637fbbb4f01d379208d6bae0a204e54",
+        "date": "2026-12-23T17:00:29.000Z"
+      }
+    ]
+  }
+}
